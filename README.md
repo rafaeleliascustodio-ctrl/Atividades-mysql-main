@@ -57,8 +57,4 @@ Versão simplificada de um sistema comercial para estudo de modelagem relacional
 * MySQL
 * SQL
 * Docker (quando aplicável)
-* MySQL Workbench
-
-## Autor
-
-Douglas de Souza Paixão
+* MySQL Workbench  
